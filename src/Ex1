@@ -1,0 +1,11 @@
+Ao criar uma thread quando é melhor estender Thread e quando é melhor implementar
+Runnable?
+R: É mais fácil criar uma classe filha de Thread do que
+usar um objeto Runnable, porém, é uma boa prática de
+programação optar pelo segundo modo.
+▪ É melhor estender classes somente quando estas serão
+melhoradas ou modificadas de alguma forma, por exemplo
+estender Thread quando for necessário sobrepor um ou
+mais de seus métodos, além do método run().
+▪ Ao implementar Runnable é permitido a uma thread
+herdar uma classe que não seja Thread.
